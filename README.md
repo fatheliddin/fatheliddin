@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**fatheliddin/fatheliddin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Fazliddin&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Front-end+Developer;HTML+%7C+CSS+%7C+JavaScript;Always+learning+something+new" alt="typing" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" alt="skills" />
+
+### 🔥 Streak
+
+<img src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true" alt="streak" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%" />
+
+</div>
