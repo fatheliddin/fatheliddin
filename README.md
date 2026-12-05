@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=111111&height=160&text=Fazliddin%20Abdulazizov&fontSize=40&fontColor=ffffff" width="100%" alt="Fazliddin Abdulazizov" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=888888&center=true&vCenter=true&width=500&lines=Front-end+Developer;React+%7C+Tailwind+CSS;HTML5+%7C+CSS3+%7C+JavaScript" alt="Frontend Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=888888&center=true&vCenter=true&width=500&lines=Frontend+Developer;React+%7C+Tailwind+CSS;HTML5+%7C+CSS3+%7C+JavaScript" alt="Frontend Engineer" />
 
 </div>
 
@@ -10,7 +10,7 @@
 
 ## About
 
-I am a fronteend developer. I build web interfaces with HTML5, CSS3, JavaScript and React, and style them with Tailwind CSS or Bootstrap.
+I am a frontend developer. I build web interfaces with HTML5, CSS3, JavaScript and React, and style them with Tailwind CSS or Bootstrap.
 
 ## Tech Stack
 
